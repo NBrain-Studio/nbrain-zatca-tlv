@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nbrain-zatca-tlv"
+version = "1.0.0"
+description = "Zero-dependency Saudi ZATCA Phase 1 & Phase 2 Fatoora TLV QR encoder, decoder, and VAT validator with Decimal precision by NBrain (nbra.in) & Eng. Nadeem Badr."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+authors = [
+    {name = "Eng. Nadeem Mohamed Badr El-Din", email = "hi@nadeembadr.com"}
+]
+keywords = ["zatca", "saudi-arabia", "fatoora", "e-invoicing", "tlv", "qr-code", "vat", "erp", "nbrain"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Office/Business :: Financial :: Accounting",
+]
+
+[project.urls]
+Homepage = "https://nbra.in/brand"
+Documentation = "https://nadeembadr.com/solutions/zatca-phase-2-erp/"
+Repository = "https://github.com/NBrain-Studio/nbrain-zatca-tlv"
+"Live Demo" = "https://zatca.nbra.in"
+
+[project.scripts]
+nbrain-zatca-tlv = "nbrain_zatca_tlv.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
